@@ -1,0 +1,19 @@
+# Compiled binaries & objects
+test_k
+main_cuda
+generate
+main_cpp
+*.o
+*.out
+*.exe
+
+# Generated benchmark data & large outputs
+date.txt
+output*.txt
+*.csv
+
+# Python & IDE caches
+__pycache__/
+*.pyc
+.vscode/
+.idea/
